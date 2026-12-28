@@ -635,3 +635,7 @@ body.loaded .featured > *:nth-child(2) { animation: inRight .8s cubic-bezier(.2,
   .match .main-shot::before, .match .yt::before, .scroll-progress, .ld-grid { display: none; }
   .embers { display: none; }
 }
+
+/* La cuadrícula de proyectos se completa sin huecos en cada ancho */
+@media (min-width: 861px) { .hero-grid .hero-card:last-child { grid-column: span 2; aspect-ratio: auto; } }
+@media (min-width: 1181px) { .hero-grid .hero-card.wide { grid-column: span 2; aspect-ratio: auto; } }
